@@ -1,0 +1,29 @@
+Job Title: AI / ML Engineer
+
+Location: Remote / Hybrid
+Experience Level: Entry Level / Fresher
+
+About the Role:
+We are looking for a passionate AI/ML Engineer to join our growing AI Innovation Team. In this role, you will help design, implement, and deploy Machine Learning and Deep Learning solutions to solve real-world business challenges. You will work closely with senior engineers to build data pipelines, train models, and integrate AI capabilities into our core products.
+
+Key Responsibilities:
+- Design, build, and optimize machine learning models for classification, regression, clustering, and recommendation systems.
+- Clean, preprocess, and analyze raw data from diverse sources using pandas and numpy.
+- Implement Natural Language Processing (NLP) models for sentiment analysis, text classification, and entity recognition.
+- Train and evaluate deep learning architectures using PyTorch, TensorFlow, or Keras.
+- Build and evaluate feature pipelines, scaling techniques, and hyperparameter tuning sweeps using scikit-learn.
+- Collaborate with software development teams to deploy models via REST APIs (FastAPI/Flask) or serverless architectures.
+- Maintain codebase quality using git version control and collaborative workflows.
+
+Required Technical Skills:
+- Programming Languages: Python, SQL, R
+- Machine Learning & Deep Learning: Scikit-learn, TensorFlow, PyTorch, Keras, Pandas, NumPy, SciPy
+- NLP & Text Processing: NLTK, Spacy, TF-IDF, Word Embeddings, Cosine Similarity, HuggingFace
+- Data Engineering & Visualization: Matplotlib, Seaborn, SQL, ETL pipelines
+- Tools & Devops: Git, Docker, Jupyter Notebooks, Streamlit
+
+Qualifications:
+- Bachelor's or Master's degree in Computer Science, Data Science, AI/ML, Mathematics, or a related field.
+- Familiarity with basic mathematical concepts (Linear Algebra, Calculus, Statistics, Probability).
+- Strong problem-solving abilities and a willingness to learn new technologies.
+- Excellent communication and teamwork skills.
