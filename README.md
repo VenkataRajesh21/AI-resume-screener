@@ -1,8 +1,13 @@
 # AI Resume Screening System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-resume-screener-bfj7flneavgrmczqf7y6ax.streamlit.app/)
+
 An NLP-based Resume Screening System built with Python, Scikit-learn, and Streamlit. This application parses resume PDFs, extracts text, identifies skills, and computes compatibility percentages against target Job Descriptions using TF-IDF Vectorization and Cosine Similarity. 
 
 This project is structured as a production-quality, beginner-friendly machine learning portfolio project for AI/ML engineers.
+
+👉 **[Interact with the Live Demo here](https://ai-resume-screener-bfj7flneavgrmczqf7y6ax.streamlit.app/)**
+
 
 ---
 
